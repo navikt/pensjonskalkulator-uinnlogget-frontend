@@ -8,7 +8,7 @@ const nextConfig = {
   reactStrictMode: true,
   images: {
     domains: ['www.nav.no'],
-    formats: ['image/avif', 'image/webp'],
+    formats: ['image/webp'],
   },
 }
 
